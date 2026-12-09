@@ -168,6 +168,14 @@ section[id], header { scroll-margin-top: 16px; }
   color: var(--plum);
 }
 .names .and { margin: 6px 0; font-size: 0.45em; color: var(--gold-deep); }
+/* Great Vibes' capital "A" reads as a lowercase "a"; set initials in a serif italic */
+.names > span:not(.and)::first-letter {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 0.9em;
+  margin-right: 0.04em;
+}
 
 .date-row {
   display: grid;

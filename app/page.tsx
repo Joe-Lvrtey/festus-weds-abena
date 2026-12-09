@@ -23,7 +23,7 @@ function Hero() {
   const { groom, bride, groomFullName, brideFullName, verses } = wedding;
   return (
     <header className="hero">
-      <p className="eyebrow small">Together with their families</p>
+      <p className="eyebrow small">Together with our families</p>
       <p className="monogram" aria-hidden="true">
         {groom[0]}
         <span>&amp;</span>

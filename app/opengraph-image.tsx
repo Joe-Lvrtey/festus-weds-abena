@@ -23,6 +23,16 @@ const dateLine = [
 
 const font = (file: string) => readFile(join(process.cwd(), "app/og-fonts", file));
 
+// Great Vibes' capital "A" reads as a lowercase "a"; set initials in serif italic.
+function Name({ text }: { text: string }) {
+  return (
+    <span style={{ display: "flex", alignItems: "baseline" }}>
+      <span style={{ fontFamily: "Cormorant", fontStyle: "italic", fontSize: 135 }}>{text[0]}</span>
+      <span>{text.slice(1)}</span>
+    </span>
+  );
+}
+
 export default async function Image() {
   const [script, caps, serif] = await Promise.all([
     font("GreatVibes.ttf"),
@@ -71,7 +81,7 @@ export default async function Image() {
                 color: goldDeep,
               }}
             >
-              TOGETHER WITH THEIR FAMILIES
+              TOGETHER WITH OUR FAMILIES
             </div>
 
             <div
@@ -84,9 +94,9 @@ export default async function Image() {
                 lineHeight: 1.1,
               }}
             >
-              <span>{wedding.groom}</span>
+              <Name text={wedding.groom} />
               <span style={{ margin: "0 28px", fontSize: 90, color: gold }}>&amp;</span>
-              <span>{wedding.bride}</span>
+              <Name text={wedding.bride} />
             </div>
 
             <div
