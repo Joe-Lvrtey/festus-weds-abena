@@ -18,6 +18,7 @@ const fmt = (opts: Intl.DateTimeFormatOptions) =>
 const dateLine = [
   fmt({ weekday: "long" }),
   fmt({ day: "numeric", month: "long", year: "numeric" }),
+  wedding.timeLabel,
   wedding.venues[0].name,
 ].join("  ·  ");
 

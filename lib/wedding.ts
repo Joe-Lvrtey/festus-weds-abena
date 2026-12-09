@@ -19,10 +19,9 @@ export const wedding = {
   brideFullName: "Abena Okyerebea Asare",
 
   // Saturday, 6 February 2027 (Ghana time, UTC+0).
-  // TODO: set the real start time, e.g. "2027-02-06T10:00:00+00:00".
-  date: "2027-02-06T00:00:00+00:00",
-  // Shown next to the date in the hero. Leave empty until the time is confirmed.
-  timeLabel: "",
+  date: "2027-02-06T12:30:00+00:00",
+  // Shown next to the date in the hero.
+  timeLabel: "12:30 PM",
 
   venues: [
     {
@@ -30,6 +29,7 @@ export const wedding = {
       name: "Abiriw",
       address: "Abiriw, Ghana",
       gps: "XWM8+2Q",
+      time: "12:30 PM",
       mapsUrl: "https://maps.app.goo.gl/o2o5JUwXtEMSMVLT7",
     },
   ] as Venue[],
